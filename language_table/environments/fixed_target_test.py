@@ -1,5 +1,7 @@
 """Tests for LanguageTable(fixed_target=True)."""
 
+import importlib.util
+
 from absl.testing import absltest
 from language_table.environments import blocks
 from language_table.environments import language_table
@@ -8,6 +10,7 @@ from language_table.environments.utils import keep_out
 import numpy as np
 
 DIRECTIONS = [np.array(d, float) for d in ([1, 0], [0, 1], [-1, 0], [0, -1])]
+HAVE_TF_AGENTS = importlib.util.find_spec('tf_agents') is not None
 
 
 def make(fixed_target=False, seed=3):
@@ -126,6 +129,36 @@ class FixedTargetTest(absltest.TestCase):
         fixed_target=True)
     env.reset()  # No reward, nothing to fix.
     self.assertIsNone(env._keep_out)
+
+
+@absltest.skipUnless(HAVE_TF_AGENTS, 'the oracle needs tf_agents')
+class FixedTargetOracleTest(absltest.TestCase):
+
+  def test_oracle_solves_with_fixed_target(self):
+    # pylint: disable=g-import-not-at-top
+    from language_table.environments.oracles import push_oracle_rrt_slowdown
+    from tf_agents.environments import gym_wrapper
+    env = make(fixed_target=True, seed=0)
+    env.get_control_frequency = lambda: env._control_frequency
+    wrapped = gym_wrapper.GymWrapper(env)
+    oracle = push_oracle_rrt_slowdown.ObstacleOrientedPushOracleBoard2dRRT(
+        wrapped, use_ee_planner=True)
+    solved = 0
+    for _ in range(3):
+      planned = False
+      while not planned:  # As in language_table's eval: skip unplannable ones.
+        ts = wrapped.reset()
+        planned = oracle.get_plan(wrapped.compute_state())
+      pos0, _ = pose(env, env.target_block_id)
+      oracle.reset()
+      for _ in range(300):
+        ts = wrapped.step(oracle.action(ts).action)
+        if ts.is_last():
+          break
+      np.testing.assert_allclose(pose(env, env.target_block_id)[0], pos0,
+                                 atol=1e-6)
+      solved += int(env.succeeded)
+    self.assertGreaterEqual(solved, 2)
 
 
 if __name__ == '__main__':
