@@ -29,6 +29,7 @@ from gym import spaces
 from language_table.environments import blocks as blocks_module
 from language_table.environments import constants
 from language_table.environments.rewards import task_info
+from language_table.environments.utils import keep_out as keep_out_lib
 from language_table.environments.utils import utils_pybullet
 from language_table.environments.utils import xarm_sim_robot
 from language_table.environments.utils.pose3d import Pose3d
@@ -55,7 +56,8 @@ class LanguageTable(gym.Env):
                delay_reward_steps=0,
                render_text_in_image=True,
                debug_visuals = False,
-               add_invisible_walls = False):
+               add_invisible_walls = False,
+               fixed_target = False):
     """Creates an env instance.
 
     Args:
@@ -76,9 +78,18 @@ class LanguageTable(gym.Env):
       debug_visuals: bool, Whether to render debug visuals.
       add_invisible_walls: bool, (Experimental) Whether to add walls that
         prevent the blocks from sliding off the edges.
+      fixed_target: bool, whether the block the instruction pushes towards
+        (the reward's target block, e.g. block2block) cannot be moved. It gets
+        mass 0 for the episode (restored at the next reset), and the arm is
+        stopped at its outline: the commanded effector is kept outside the
+        block footprint grown by the tip radius, sliding along it with
+        friction. Other blocks still move normally.
     """
     self._block_mode = block_mode
     self._training = training
+    self._fixed_target = fixed_target
+    self._fixed = None  # (body id, original mass) of the fixed target.
+    self._keep_out = None  # (footprint, radius, friction) of the fixed target.
     self._reward_calculator = None
     self._instruction = None
     self._instruction_str = None
@@ -141,6 +152,8 @@ class LanguageTable(gym.Env):
     self.observation_space = self._create_observation_space(image_size)
 
   def reset(self, reset_poses = True):
+    # Blocks are reused across episodes: restore the last target's mass.
+    self._release_target()
     # Choose a subset of the possible blocks to be on the table.
     all_combinations = blocks_module.get_all_block_subsets(
         self._block_mode, self._training)
@@ -168,8 +181,41 @@ class LanguageTable(gym.Env):
             radius=goal_radius,
             rgba=(0, 1, 0, 0.5))
 
+    # The reward (and so the target) does not exist yet during __init__.
+    if self._fixed_target and self._reward_calculator is not None:
+      self._fix_target()
+
     observation = self._compute_observation(state=state)
     return observation
+
+  @property
+  def target_block_id(self):
+    """PyBullet body id of the reward's target block."""
+    target = getattr(self._reward_calculator, '_target_block', None)
+    if target is None:
+      raise ValueError('fixed_target needs a reward with a target block, '
+                       'e.g. block2block.')
+    return self._block_to_pybullet_id[target]
+
+  def _fix_target(self):
+    # A PyBullet body with zero mass is static: contacts cannot move it.
+    client, body = self._pybullet_client, self.target_block_id
+    self._fixed = (body, client.getDynamicsInfo(body, -1)[0])
+    client.resetBaseVelocity(body, [0, 0, 0], [0, 0, 0])
+    client.changeDynamics(body, -1, mass=0.0)
+    # Bullet multiplies the two lateral friction coefficients (0.5 * 1.0).
+    friction = (client.getDynamicsInfo(body, -1)[1]
+                * client.getDynamicsInfo(self._robot.end_effector, 0)[1])
+    self._keep_out = (keep_out_lib.block_footprint(client, body),
+                      keep_out_lib.TIP_RADIUS + keep_out_lib.KEEP_OUT_MARGIN,
+                      friction)
+
+  def _release_target(self):
+    if self._fixed is not None:
+      body, mass = self._fixed
+      self._pybullet_client.changeDynamics(body, -1, mass=mass)
+      self._fixed = None
+      self._keep_out = None
 
   def seed(self, seed=None):
     rng = np.random.RandomState(seed=seed)
@@ -607,6 +653,11 @@ class LanguageTable(gym.Env):
     target_effector_translation[0:2] = np.clip(target_effector_translation[0:2],
                                                self._workspace_bounds[0],
                                                self._workspace_bounds[1])
+    if self._keep_out is not None:
+      # Stop (or slide) the commanded effector at the fixed target's outline.
+      target_effector_translation[0:2] = keep_out_lib.keep_out(
+          self._target_effector_pose.translation[:2],
+          target_effector_translation[0:2], *self._keep_out)
     target_effector_translation[-1] = constants.EFFECTOR_HEIGHT
     target_effector_pose = Pose3d(
         rotation=constants.EFFECTOR_DOWN_ROTATION,
