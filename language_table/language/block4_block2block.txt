@@ -1,0 +1,1728 @@
+move the blue block close to the green block
+move the blue block close to the green star
+move the blue block close to the moon
+move the blue block close to the pentagon
+move the blue block close to the red block
+move the blue block close to the red moon
+move the blue block close to the star
+move the blue block close to the yellow block
+move the blue block close to the yellow pentagon
+move the blue block next to the green block
+move the blue block next to the green star
+move the blue block next to the moon
+move the blue block next to the pentagon
+move the blue block next to the red block
+move the blue block next to the red moon
+move the blue block next to the star
+move the blue block next to the yellow block
+move the blue block next to the yellow pentagon
+move the blue block to the green block
+move the blue block to the green star
+move the blue block to the moon
+move the blue block to the pentagon
+move the blue block to the red block
+move the blue block to the red moon
+move the blue block to the star
+move the blue block to the yellow block
+move the blue block to the yellow pentagon
+move the blue block towards the green block
+move the blue block towards the green star
+move the blue block towards the moon
+move the blue block towards the pentagon
+move the blue block towards the red block
+move the blue block towards the red moon
+move the blue block towards the star
+move the blue block towards the yellow block
+move the blue block towards the yellow pentagon
+move the blue cube close to the green block
+move the blue cube close to the green star
+move the blue cube close to the moon
+move the blue cube close to the pentagon
+move the blue cube close to the red block
+move the blue cube close to the red moon
+move the blue cube close to the star
+move the blue cube close to the yellow block
+move the blue cube close to the yellow pentagon
+move the blue cube next to the green block
+move the blue cube next to the green star
+move the blue cube next to the moon
+move the blue cube next to the pentagon
+move the blue cube next to the red block
+move the blue cube next to the red moon
+move the blue cube next to the star
+move the blue cube next to the yellow block
+move the blue cube next to the yellow pentagon
+move the blue cube to the green block
+move the blue cube to the green star
+move the blue cube to the moon
+move the blue cube to the pentagon
+move the blue cube to the red block
+move the blue cube to the red moon
+move the blue cube to the star
+move the blue cube to the yellow block
+move the blue cube to the yellow pentagon
+move the blue cube towards the green block
+move the blue cube towards the green star
+move the blue cube towards the moon
+move the blue cube towards the pentagon
+move the blue cube towards the red block
+move the blue cube towards the red moon
+move the blue cube towards the star
+move the blue cube towards the yellow block
+move the blue cube towards the yellow pentagon
+move the cube close to the green block
+move the cube close to the green star
+move the cube close to the moon
+move the cube close to the pentagon
+move the cube close to the red block
+move the cube close to the red moon
+move the cube close to the star
+move the cube close to the yellow block
+move the cube close to the yellow pentagon
+move the cube next to the green block
+move the cube next to the green star
+move the cube next to the moon
+move the cube next to the pentagon
+move the cube next to the red block
+move the cube next to the red moon
+move the cube next to the star
+move the cube next to the yellow block
+move the cube next to the yellow pentagon
+move the cube to the green block
+move the cube to the green star
+move the cube to the moon
+move the cube to the pentagon
+move the cube to the red block
+move the cube to the red moon
+move the cube to the star
+move the cube to the yellow block
+move the cube to the yellow pentagon
+move the cube towards the green block
+move the cube towards the green star
+move the cube towards the moon
+move the cube towards the pentagon
+move the cube towards the red block
+move the cube towards the red moon
+move the cube towards the star
+move the cube towards the yellow block
+move the cube towards the yellow pentagon
+move the green block close to the blue block
+move the green block close to the blue cube
+move the green block close to the cube
+move the green block close to the moon
+move the green block close to the pentagon
+move the green block close to the red block
+move the green block close to the red moon
+move the green block close to the yellow block
+move the green block close to the yellow pentagon
+move the green block next to the blue block
+move the green block next to the blue cube
+move the green block next to the cube
+move the green block next to the moon
+move the green block next to the pentagon
+move the green block next to the red block
+move the green block next to the red moon
+move the green block next to the yellow block
+move the green block next to the yellow pentagon
+move the green block to the blue block
+move the green block to the blue cube
+move the green block to the cube
+move the green block to the moon
+move the green block to the pentagon
+move the green block to the red block
+move the green block to the red moon
+move the green block to the yellow block
+move the green block to the yellow pentagon
+move the green block towards the blue block
+move the green block towards the blue cube
+move the green block towards the cube
+move the green block towards the moon
+move the green block towards the pentagon
+move the green block towards the red block
+move the green block towards the red moon
+move the green block towards the yellow block
+move the green block towards the yellow pentagon
+move the green star close to the blue block
+move the green star close to the blue cube
+move the green star close to the cube
+move the green star close to the moon
+move the green star close to the pentagon
+move the green star close to the red block
+move the green star close to the red moon
+move the green star close to the yellow block
+move the green star close to the yellow pentagon
+move the green star next to the blue block
+move the green star next to the blue cube
+move the green star next to the cube
+move the green star next to the moon
+move the green star next to the pentagon
+move the green star next to the red block
+move the green star next to the red moon
+move the green star next to the yellow block
+move the green star next to the yellow pentagon
+move the green star to the blue block
+move the green star to the blue cube
+move the green star to the cube
+move the green star to the moon
+move the green star to the pentagon
+move the green star to the red block
+move the green star to the red moon
+move the green star to the yellow block
+move the green star to the yellow pentagon
+move the green star towards the blue block
+move the green star towards the blue cube
+move the green star towards the cube
+move the green star towards the moon
+move the green star towards the pentagon
+move the green star towards the red block
+move the green star towards the red moon
+move the green star towards the yellow block
+move the green star towards the yellow pentagon
+move the moon close to the blue block
+move the moon close to the blue cube
+move the moon close to the cube
+move the moon close to the green block
+move the moon close to the green star
+move the moon close to the pentagon
+move the moon close to the star
+move the moon close to the yellow block
+move the moon close to the yellow pentagon
+move the moon next to the blue block
+move the moon next to the blue cube
+move the moon next to the cube
+move the moon next to the green block
+move the moon next to the green star
+move the moon next to the pentagon
+move the moon next to the star
+move the moon next to the yellow block
+move the moon next to the yellow pentagon
+move the moon to the blue block
+move the moon to the blue cube
+move the moon to the cube
+move the moon to the green block
+move the moon to the green star
+move the moon to the pentagon
+move the moon to the star
+move the moon to the yellow block
+move the moon to the yellow pentagon
+move the moon towards the blue block
+move the moon towards the blue cube
+move the moon towards the cube
+move the moon towards the green block
+move the moon towards the green star
+move the moon towards the pentagon
+move the moon towards the star
+move the moon towards the yellow block
+move the moon towards the yellow pentagon
+move the pentagon close to the blue block
+move the pentagon close to the blue cube
+move the pentagon close to the cube
+move the pentagon close to the green block
+move the pentagon close to the green star
+move the pentagon close to the moon
+move the pentagon close to the red block
+move the pentagon close to the red moon
+move the pentagon close to the star
+move the pentagon next to the blue block
+move the pentagon next to the blue cube
+move the pentagon next to the cube
+move the pentagon next to the green block
+move the pentagon next to the green star
+move the pentagon next to the moon
+move the pentagon next to the red block
+move the pentagon next to the red moon
+move the pentagon next to the star
+move the pentagon to the blue block
+move the pentagon to the blue cube
+move the pentagon to the cube
+move the pentagon to the green block
+move the pentagon to the green star
+move the pentagon to the moon
+move the pentagon to the red block
+move the pentagon to the red moon
+move the pentagon to the star
+move the pentagon towards the blue block
+move the pentagon towards the blue cube
+move the pentagon towards the cube
+move the pentagon towards the green block
+move the pentagon towards the green star
+move the pentagon towards the moon
+move the pentagon towards the red block
+move the pentagon towards the red moon
+move the pentagon towards the star
+move the red block close to the blue block
+move the red block close to the blue cube
+move the red block close to the cube
+move the red block close to the green block
+move the red block close to the green star
+move the red block close to the pentagon
+move the red block close to the star
+move the red block close to the yellow block
+move the red block close to the yellow pentagon
+move the red block next to the blue block
+move the red block next to the blue cube
+move the red block next to the cube
+move the red block next to the green block
+move the red block next to the green star
+move the red block next to the pentagon
+move the red block next to the star
+move the red block next to the yellow block
+move the red block next to the yellow pentagon
+move the red block to the blue block
+move the red block to the blue cube
+move the red block to the cube
+move the red block to the green block
+move the red block to the green star
+move the red block to the pentagon
+move the red block to the star
+move the red block to the yellow block
+move the red block to the yellow pentagon
+move the red block towards the blue block
+move the red block towards the blue cube
+move the red block towards the cube
+move the red block towards the green block
+move the red block towards the green star
+move the red block towards the pentagon
+move the red block towards the star
+move the red block towards the yellow block
+move the red block towards the yellow pentagon
+move the red moon close to the blue block
+move the red moon close to the blue cube
+move the red moon close to the cube
+move the red moon close to the green block
+move the red moon close to the green star
+move the red moon close to the pentagon
+move the red moon close to the star
+move the red moon close to the yellow block
+move the red moon close to the yellow pentagon
+move the red moon next to the blue block
+move the red moon next to the blue cube
+move the red moon next to the cube
+move the red moon next to the green block
+move the red moon next to the green star
+move the red moon next to the pentagon
+move the red moon next to the star
+move the red moon next to the yellow block
+move the red moon next to the yellow pentagon
+move the red moon to the blue block
+move the red moon to the blue cube
+move the red moon to the cube
+move the red moon to the green block
+move the red moon to the green star
+move the red moon to the pentagon
+move the red moon to the star
+move the red moon to the yellow block
+move the red moon to the yellow pentagon
+move the red moon towards the blue block
+move the red moon towards the blue cube
+move the red moon towards the cube
+move the red moon towards the green block
+move the red moon towards the green star
+move the red moon towards the pentagon
+move the red moon towards the star
+move the red moon towards the yellow block
+move the red moon towards the yellow pentagon
+move the star close to the blue block
+move the star close to the blue cube
+move the star close to the cube
+move the star close to the moon
+move the star close to the pentagon
+move the star close to the red block
+move the star close to the red moon
+move the star close to the yellow block
+move the star close to the yellow pentagon
+move the star next to the blue block
+move the star next to the blue cube
+move the star next to the cube
+move the star next to the moon
+move the star next to the pentagon
+move the star next to the red block
+move the star next to the red moon
+move the star next to the yellow block
+move the star next to the yellow pentagon
+move the star to the blue block
+move the star to the blue cube
+move the star to the cube
+move the star to the moon
+move the star to the pentagon
+move the star to the red block
+move the star to the red moon
+move the star to the yellow block
+move the star to the yellow pentagon
+move the star towards the blue block
+move the star towards the blue cube
+move the star towards the cube
+move the star towards the moon
+move the star towards the pentagon
+move the star towards the red block
+move the star towards the red moon
+move the star towards the yellow block
+move the star towards the yellow pentagon
+move the yellow block close to the blue block
+move the yellow block close to the blue cube
+move the yellow block close to the cube
+move the yellow block close to the green block
+move the yellow block close to the green star
+move the yellow block close to the moon
+move the yellow block close to the red block
+move the yellow block close to the red moon
+move the yellow block close to the star
+move the yellow block next to the blue block
+move the yellow block next to the blue cube
+move the yellow block next to the cube
+move the yellow block next to the green block
+move the yellow block next to the green star
+move the yellow block next to the moon
+move the yellow block next to the red block
+move the yellow block next to the red moon
+move the yellow block next to the star
+move the yellow block to the blue block
+move the yellow block to the blue cube
+move the yellow block to the cube
+move the yellow block to the green block
+move the yellow block to the green star
+move the yellow block to the moon
+move the yellow block to the red block
+move the yellow block to the red moon
+move the yellow block to the star
+move the yellow block towards the blue block
+move the yellow block towards the blue cube
+move the yellow block towards the cube
+move the yellow block towards the green block
+move the yellow block towards the green star
+move the yellow block towards the moon
+move the yellow block towards the red block
+move the yellow block towards the red moon
+move the yellow block towards the star
+move the yellow pentagon close to the blue block
+move the yellow pentagon close to the blue cube
+move the yellow pentagon close to the cube
+move the yellow pentagon close to the green block
+move the yellow pentagon close to the green star
+move the yellow pentagon close to the moon
+move the yellow pentagon close to the red block
+move the yellow pentagon close to the red moon
+move the yellow pentagon close to the star
+move the yellow pentagon next to the blue block
+move the yellow pentagon next to the blue cube
+move the yellow pentagon next to the cube
+move the yellow pentagon next to the green block
+move the yellow pentagon next to the green star
+move the yellow pentagon next to the moon
+move the yellow pentagon next to the red block
+move the yellow pentagon next to the red moon
+move the yellow pentagon next to the star
+move the yellow pentagon to the blue block
+move the yellow pentagon to the blue cube
+move the yellow pentagon to the cube
+move the yellow pentagon to the green block
+move the yellow pentagon to the green star
+move the yellow pentagon to the moon
+move the yellow pentagon to the red block
+move the yellow pentagon to the red moon
+move the yellow pentagon to the star
+move the yellow pentagon towards the blue block
+move the yellow pentagon towards the blue cube
+move the yellow pentagon towards the cube
+move the yellow pentagon towards the green block
+move the yellow pentagon towards the green star
+move the yellow pentagon towards the moon
+move the yellow pentagon towards the red block
+move the yellow pentagon towards the red moon
+move the yellow pentagon towards the star
+push the blue block close to the green block
+push the blue block close to the green star
+push the blue block close to the moon
+push the blue block close to the pentagon
+push the blue block close to the red block
+push the blue block close to the red moon
+push the blue block close to the star
+push the blue block close to the yellow block
+push the blue block close to the yellow pentagon
+push the blue block next to the green block
+push the blue block next to the green star
+push the blue block next to the moon
+push the blue block next to the pentagon
+push the blue block next to the red block
+push the blue block next to the red moon
+push the blue block next to the star
+push the blue block next to the yellow block
+push the blue block next to the yellow pentagon
+push the blue block to the green block
+push the blue block to the green star
+push the blue block to the moon
+push the blue block to the pentagon
+push the blue block to the red block
+push the blue block to the red moon
+push the blue block to the star
+push the blue block to the yellow block
+push the blue block to the yellow pentagon
+push the blue block towards the green block
+push the blue block towards the green star
+push the blue block towards the moon
+push the blue block towards the pentagon
+push the blue block towards the red block
+push the blue block towards the red moon
+push the blue block towards the star
+push the blue block towards the yellow block
+push the blue block towards the yellow pentagon
+push the blue cube close to the green block
+push the blue cube close to the green star
+push the blue cube close to the moon
+push the blue cube close to the pentagon
+push the blue cube close to the red block
+push the blue cube close to the red moon
+push the blue cube close to the star
+push the blue cube close to the yellow block
+push the blue cube close to the yellow pentagon
+push the blue cube next to the green block
+push the blue cube next to the green star
+push the blue cube next to the moon
+push the blue cube next to the pentagon
+push the blue cube next to the red block
+push the blue cube next to the red moon
+push the blue cube next to the star
+push the blue cube next to the yellow block
+push the blue cube next to the yellow pentagon
+push the blue cube to the green block
+push the blue cube to the green star
+push the blue cube to the moon
+push the blue cube to the pentagon
+push the blue cube to the red block
+push the blue cube to the red moon
+push the blue cube to the star
+push the blue cube to the yellow block
+push the blue cube to the yellow pentagon
+push the blue cube towards the green block
+push the blue cube towards the green star
+push the blue cube towards the moon
+push the blue cube towards the pentagon
+push the blue cube towards the red block
+push the blue cube towards the red moon
+push the blue cube towards the star
+push the blue cube towards the yellow block
+push the blue cube towards the yellow pentagon
+push the cube close to the green block
+push the cube close to the green star
+push the cube close to the moon
+push the cube close to the pentagon
+push the cube close to the red block
+push the cube close to the red moon
+push the cube close to the star
+push the cube close to the yellow block
+push the cube close to the yellow pentagon
+push the cube next to the green block
+push the cube next to the green star
+push the cube next to the moon
+push the cube next to the pentagon
+push the cube next to the red block
+push the cube next to the red moon
+push the cube next to the star
+push the cube next to the yellow block
+push the cube next to the yellow pentagon
+push the cube to the green block
+push the cube to the green star
+push the cube to the moon
+push the cube to the pentagon
+push the cube to the red block
+push the cube to the red moon
+push the cube to the star
+push the cube to the yellow block
+push the cube to the yellow pentagon
+push the cube towards the green block
+push the cube towards the green star
+push the cube towards the moon
+push the cube towards the pentagon
+push the cube towards the red block
+push the cube towards the red moon
+push the cube towards the star
+push the cube towards the yellow block
+push the cube towards the yellow pentagon
+push the green block close to the blue block
+push the green block close to the blue cube
+push the green block close to the cube
+push the green block close to the moon
+push the green block close to the pentagon
+push the green block close to the red block
+push the green block close to the red moon
+push the green block close to the yellow block
+push the green block close to the yellow pentagon
+push the green block next to the blue block
+push the green block next to the blue cube
+push the green block next to the cube
+push the green block next to the moon
+push the green block next to the pentagon
+push the green block next to the red block
+push the green block next to the red moon
+push the green block next to the yellow block
+push the green block next to the yellow pentagon
+push the green block to the blue block
+push the green block to the blue cube
+push the green block to the cube
+push the green block to the moon
+push the green block to the pentagon
+push the green block to the red block
+push the green block to the red moon
+push the green block to the yellow block
+push the green block to the yellow pentagon
+push the green block towards the blue block
+push the green block towards the blue cube
+push the green block towards the cube
+push the green block towards the moon
+push the green block towards the pentagon
+push the green block towards the red block
+push the green block towards the red moon
+push the green block towards the yellow block
+push the green block towards the yellow pentagon
+push the green star close to the blue block
+push the green star close to the blue cube
+push the green star close to the cube
+push the green star close to the moon
+push the green star close to the pentagon
+push the green star close to the red block
+push the green star close to the red moon
+push the green star close to the yellow block
+push the green star close to the yellow pentagon
+push the green star next to the blue block
+push the green star next to the blue cube
+push the green star next to the cube
+push the green star next to the moon
+push the green star next to the pentagon
+push the green star next to the red block
+push the green star next to the red moon
+push the green star next to the yellow block
+push the green star next to the yellow pentagon
+push the green star to the blue block
+push the green star to the blue cube
+push the green star to the cube
+push the green star to the moon
+push the green star to the pentagon
+push the green star to the red block
+push the green star to the red moon
+push the green star to the yellow block
+push the green star to the yellow pentagon
+push the green star towards the blue block
+push the green star towards the blue cube
+push the green star towards the cube
+push the green star towards the moon
+push the green star towards the pentagon
+push the green star towards the red block
+push the green star towards the red moon
+push the green star towards the yellow block
+push the green star towards the yellow pentagon
+push the moon close to the blue block
+push the moon close to the blue cube
+push the moon close to the cube
+push the moon close to the green block
+push the moon close to the green star
+push the moon close to the pentagon
+push the moon close to the star
+push the moon close to the yellow block
+push the moon close to the yellow pentagon
+push the moon next to the blue block
+push the moon next to the blue cube
+push the moon next to the cube
+push the moon next to the green block
+push the moon next to the green star
+push the moon next to the pentagon
+push the moon next to the star
+push the moon next to the yellow block
+push the moon next to the yellow pentagon
+push the moon to the blue block
+push the moon to the blue cube
+push the moon to the cube
+push the moon to the green block
+push the moon to the green star
+push the moon to the pentagon
+push the moon to the star
+push the moon to the yellow block
+push the moon to the yellow pentagon
+push the moon towards the blue block
+push the moon towards the blue cube
+push the moon towards the cube
+push the moon towards the green block
+push the moon towards the green star
+push the moon towards the pentagon
+push the moon towards the star
+push the moon towards the yellow block
+push the moon towards the yellow pentagon
+push the pentagon close to the blue block
+push the pentagon close to the blue cube
+push the pentagon close to the cube
+push the pentagon close to the green block
+push the pentagon close to the green star
+push the pentagon close to the moon
+push the pentagon close to the red block
+push the pentagon close to the red moon
+push the pentagon close to the star
+push the pentagon next to the blue block
+push the pentagon next to the blue cube
+push the pentagon next to the cube
+push the pentagon next to the green block
+push the pentagon next to the green star
+push the pentagon next to the moon
+push the pentagon next to the red block
+push the pentagon next to the red moon
+push the pentagon next to the star
+push the pentagon to the blue block
+push the pentagon to the blue cube
+push the pentagon to the cube
+push the pentagon to the green block
+push the pentagon to the green star
+push the pentagon to the moon
+push the pentagon to the red block
+push the pentagon to the red moon
+push the pentagon to the star
+push the pentagon towards the blue block
+push the pentagon towards the blue cube
+push the pentagon towards the cube
+push the pentagon towards the green block
+push the pentagon towards the green star
+push the pentagon towards the moon
+push the pentagon towards the red block
+push the pentagon towards the red moon
+push the pentagon towards the star
+push the red block close to the blue block
+push the red block close to the blue cube
+push the red block close to the cube
+push the red block close to the green block
+push the red block close to the green star
+push the red block close to the pentagon
+push the red block close to the star
+push the red block close to the yellow block
+push the red block close to the yellow pentagon
+push the red block next to the blue block
+push the red block next to the blue cube
+push the red block next to the cube
+push the red block next to the green block
+push the red block next to the green star
+push the red block next to the pentagon
+push the red block next to the star
+push the red block next to the yellow block
+push the red block next to the yellow pentagon
+push the red block to the blue block
+push the red block to the blue cube
+push the red block to the cube
+push the red block to the green block
+push the red block to the green star
+push the red block to the pentagon
+push the red block to the star
+push the red block to the yellow block
+push the red block to the yellow pentagon
+push the red block towards the blue block
+push the red block towards the blue cube
+push the red block towards the cube
+push the red block towards the green block
+push the red block towards the green star
+push the red block towards the pentagon
+push the red block towards the star
+push the red block towards the yellow block
+push the red block towards the yellow pentagon
+push the red moon close to the blue block
+push the red moon close to the blue cube
+push the red moon close to the cube
+push the red moon close to the green block
+push the red moon close to the green star
+push the red moon close to the pentagon
+push the red moon close to the star
+push the red moon close to the yellow block
+push the red moon close to the yellow pentagon
+push the red moon next to the blue block
+push the red moon next to the blue cube
+push the red moon next to the cube
+push the red moon next to the green block
+push the red moon next to the green star
+push the red moon next to the pentagon
+push the red moon next to the star
+push the red moon next to the yellow block
+push the red moon next to the yellow pentagon
+push the red moon to the blue block
+push the red moon to the blue cube
+push the red moon to the cube
+push the red moon to the green block
+push the red moon to the green star
+push the red moon to the pentagon
+push the red moon to the star
+push the red moon to the yellow block
+push the red moon to the yellow pentagon
+push the red moon towards the blue block
+push the red moon towards the blue cube
+push the red moon towards the cube
+push the red moon towards the green block
+push the red moon towards the green star
+push the red moon towards the pentagon
+push the red moon towards the star
+push the red moon towards the yellow block
+push the red moon towards the yellow pentagon
+push the star close to the blue block
+push the star close to the blue cube
+push the star close to the cube
+push the star close to the moon
+push the star close to the pentagon
+push the star close to the red block
+push the star close to the red moon
+push the star close to the yellow block
+push the star close to the yellow pentagon
+push the star next to the blue block
+push the star next to the blue cube
+push the star next to the cube
+push the star next to the moon
+push the star next to the pentagon
+push the star next to the red block
+push the star next to the red moon
+push the star next to the yellow block
+push the star next to the yellow pentagon
+push the star to the blue block
+push the star to the blue cube
+push the star to the cube
+push the star to the moon
+push the star to the pentagon
+push the star to the red block
+push the star to the red moon
+push the star to the yellow block
+push the star to the yellow pentagon
+push the star towards the blue block
+push the star towards the blue cube
+push the star towards the cube
+push the star towards the moon
+push the star towards the pentagon
+push the star towards the red block
+push the star towards the red moon
+push the star towards the yellow block
+push the star towards the yellow pentagon
+push the yellow block close to the blue block
+push the yellow block close to the blue cube
+push the yellow block close to the cube
+push the yellow block close to the green block
+push the yellow block close to the green star
+push the yellow block close to the moon
+push the yellow block close to the red block
+push the yellow block close to the red moon
+push the yellow block close to the star
+push the yellow block next to the blue block
+push the yellow block next to the blue cube
+push the yellow block next to the cube
+push the yellow block next to the green block
+push the yellow block next to the green star
+push the yellow block next to the moon
+push the yellow block next to the red block
+push the yellow block next to the red moon
+push the yellow block next to the star
+push the yellow block to the blue block
+push the yellow block to the blue cube
+push the yellow block to the cube
+push the yellow block to the green block
+push the yellow block to the green star
+push the yellow block to the moon
+push the yellow block to the red block
+push the yellow block to the red moon
+push the yellow block to the star
+push the yellow block towards the blue block
+push the yellow block towards the blue cube
+push the yellow block towards the cube
+push the yellow block towards the green block
+push the yellow block towards the green star
+push the yellow block towards the moon
+push the yellow block towards the red block
+push the yellow block towards the red moon
+push the yellow block towards the star
+push the yellow pentagon close to the blue block
+push the yellow pentagon close to the blue cube
+push the yellow pentagon close to the cube
+push the yellow pentagon close to the green block
+push the yellow pentagon close to the green star
+push the yellow pentagon close to the moon
+push the yellow pentagon close to the red block
+push the yellow pentagon close to the red moon
+push the yellow pentagon close to the star
+push the yellow pentagon next to the blue block
+push the yellow pentagon next to the blue cube
+push the yellow pentagon next to the cube
+push the yellow pentagon next to the green block
+push the yellow pentagon next to the green star
+push the yellow pentagon next to the moon
+push the yellow pentagon next to the red block
+push the yellow pentagon next to the red moon
+push the yellow pentagon next to the star
+push the yellow pentagon to the blue block
+push the yellow pentagon to the blue cube
+push the yellow pentagon to the cube
+push the yellow pentagon to the green block
+push the yellow pentagon to the green star
+push the yellow pentagon to the moon
+push the yellow pentagon to the red block
+push the yellow pentagon to the red moon
+push the yellow pentagon to the star
+push the yellow pentagon towards the blue block
+push the yellow pentagon towards the blue cube
+push the yellow pentagon towards the cube
+push the yellow pentagon towards the green block
+push the yellow pentagon towards the green star
+push the yellow pentagon towards the moon
+push the yellow pentagon towards the red block
+push the yellow pentagon towards the red moon
+push the yellow pentagon towards the star
+put the blue block close to the green block
+put the blue block close to the green star
+put the blue block close to the moon
+put the blue block close to the pentagon
+put the blue block close to the red block
+put the blue block close to the red moon
+put the blue block close to the star
+put the blue block close to the yellow block
+put the blue block close to the yellow pentagon
+put the blue block next to the green block
+put the blue block next to the green star
+put the blue block next to the moon
+put the blue block next to the pentagon
+put the blue block next to the red block
+put the blue block next to the red moon
+put the blue block next to the star
+put the blue block next to the yellow block
+put the blue block next to the yellow pentagon
+put the blue block to the green block
+put the blue block to the green star
+put the blue block to the moon
+put the blue block to the pentagon
+put the blue block to the red block
+put the blue block to the red moon
+put the blue block to the star
+put the blue block to the yellow block
+put the blue block to the yellow pentagon
+put the blue block towards the green block
+put the blue block towards the green star
+put the blue block towards the moon
+put the blue block towards the pentagon
+put the blue block towards the red block
+put the blue block towards the red moon
+put the blue block towards the star
+put the blue block towards the yellow block
+put the blue block towards the yellow pentagon
+put the blue cube close to the green block
+put the blue cube close to the green star
+put the blue cube close to the moon
+put the blue cube close to the pentagon
+put the blue cube close to the red block
+put the blue cube close to the red moon
+put the blue cube close to the star
+put the blue cube close to the yellow block
+put the blue cube close to the yellow pentagon
+put the blue cube next to the green block
+put the blue cube next to the green star
+put the blue cube next to the moon
+put the blue cube next to the pentagon
+put the blue cube next to the red block
+put the blue cube next to the red moon
+put the blue cube next to the star
+put the blue cube next to the yellow block
+put the blue cube next to the yellow pentagon
+put the blue cube to the green block
+put the blue cube to the green star
+put the blue cube to the moon
+put the blue cube to the pentagon
+put the blue cube to the red block
+put the blue cube to the red moon
+put the blue cube to the star
+put the blue cube to the yellow block
+put the blue cube to the yellow pentagon
+put the blue cube towards the green block
+put the blue cube towards the green star
+put the blue cube towards the moon
+put the blue cube towards the pentagon
+put the blue cube towards the red block
+put the blue cube towards the red moon
+put the blue cube towards the star
+put the blue cube towards the yellow block
+put the blue cube towards the yellow pentagon
+put the cube close to the green block
+put the cube close to the green star
+put the cube close to the moon
+put the cube close to the pentagon
+put the cube close to the red block
+put the cube close to the red moon
+put the cube close to the star
+put the cube close to the yellow block
+put the cube close to the yellow pentagon
+put the cube next to the green block
+put the cube next to the green star
+put the cube next to the moon
+put the cube next to the pentagon
+put the cube next to the red block
+put the cube next to the red moon
+put the cube next to the star
+put the cube next to the yellow block
+put the cube next to the yellow pentagon
+put the cube to the green block
+put the cube to the green star
+put the cube to the moon
+put the cube to the pentagon
+put the cube to the red block
+put the cube to the red moon
+put the cube to the star
+put the cube to the yellow block
+put the cube to the yellow pentagon
+put the cube towards the green block
+put the cube towards the green star
+put the cube towards the moon
+put the cube towards the pentagon
+put the cube towards the red block
+put the cube towards the red moon
+put the cube towards the star
+put the cube towards the yellow block
+put the cube towards the yellow pentagon
+put the green block close to the blue block
+put the green block close to the blue cube
+put the green block close to the cube
+put the green block close to the moon
+put the green block close to the pentagon
+put the green block close to the red block
+put the green block close to the red moon
+put the green block close to the yellow block
+put the green block close to the yellow pentagon
+put the green block next to the blue block
+put the green block next to the blue cube
+put the green block next to the cube
+put the green block next to the moon
+put the green block next to the pentagon
+put the green block next to the red block
+put the green block next to the red moon
+put the green block next to the yellow block
+put the green block next to the yellow pentagon
+put the green block to the blue block
+put the green block to the blue cube
+put the green block to the cube
+put the green block to the moon
+put the green block to the pentagon
+put the green block to the red block
+put the green block to the red moon
+put the green block to the yellow block
+put the green block to the yellow pentagon
+put the green block towards the blue block
+put the green block towards the blue cube
+put the green block towards the cube
+put the green block towards the moon
+put the green block towards the pentagon
+put the green block towards the red block
+put the green block towards the red moon
+put the green block towards the yellow block
+put the green block towards the yellow pentagon
+put the green star close to the blue block
+put the green star close to the blue cube
+put the green star close to the cube
+put the green star close to the moon
+put the green star close to the pentagon
+put the green star close to the red block
+put the green star close to the red moon
+put the green star close to the yellow block
+put the green star close to the yellow pentagon
+put the green star next to the blue block
+put the green star next to the blue cube
+put the green star next to the cube
+put the green star next to the moon
+put the green star next to the pentagon
+put the green star next to the red block
+put the green star next to the red moon
+put the green star next to the yellow block
+put the green star next to the yellow pentagon
+put the green star to the blue block
+put the green star to the blue cube
+put the green star to the cube
+put the green star to the moon
+put the green star to the pentagon
+put the green star to the red block
+put the green star to the red moon
+put the green star to the yellow block
+put the green star to the yellow pentagon
+put the green star towards the blue block
+put the green star towards the blue cube
+put the green star towards the cube
+put the green star towards the moon
+put the green star towards the pentagon
+put the green star towards the red block
+put the green star towards the red moon
+put the green star towards the yellow block
+put the green star towards the yellow pentagon
+put the moon close to the blue block
+put the moon close to the blue cube
+put the moon close to the cube
+put the moon close to the green block
+put the moon close to the green star
+put the moon close to the pentagon
+put the moon close to the star
+put the moon close to the yellow block
+put the moon close to the yellow pentagon
+put the moon next to the blue block
+put the moon next to the blue cube
+put the moon next to the cube
+put the moon next to the green block
+put the moon next to the green star
+put the moon next to the pentagon
+put the moon next to the star
+put the moon next to the yellow block
+put the moon next to the yellow pentagon
+put the moon to the blue block
+put the moon to the blue cube
+put the moon to the cube
+put the moon to the green block
+put the moon to the green star
+put the moon to the pentagon
+put the moon to the star
+put the moon to the yellow block
+put the moon to the yellow pentagon
+put the moon towards the blue block
+put the moon towards the blue cube
+put the moon towards the cube
+put the moon towards the green block
+put the moon towards the green star
+put the moon towards the pentagon
+put the moon towards the star
+put the moon towards the yellow block
+put the moon towards the yellow pentagon
+put the pentagon close to the blue block
+put the pentagon close to the blue cube
+put the pentagon close to the cube
+put the pentagon close to the green block
+put the pentagon close to the green star
+put the pentagon close to the moon
+put the pentagon close to the red block
+put the pentagon close to the red moon
+put the pentagon close to the star
+put the pentagon next to the blue block
+put the pentagon next to the blue cube
+put the pentagon next to the cube
+put the pentagon next to the green block
+put the pentagon next to the green star
+put the pentagon next to the moon
+put the pentagon next to the red block
+put the pentagon next to the red moon
+put the pentagon next to the star
+put the pentagon to the blue block
+put the pentagon to the blue cube
+put the pentagon to the cube
+put the pentagon to the green block
+put the pentagon to the green star
+put the pentagon to the moon
+put the pentagon to the red block
+put the pentagon to the red moon
+put the pentagon to the star
+put the pentagon towards the blue block
+put the pentagon towards the blue cube
+put the pentagon towards the cube
+put the pentagon towards the green block
+put the pentagon towards the green star
+put the pentagon towards the moon
+put the pentagon towards the red block
+put the pentagon towards the red moon
+put the pentagon towards the star
+put the red block close to the blue block
+put the red block close to the blue cube
+put the red block close to the cube
+put the red block close to the green block
+put the red block close to the green star
+put the red block close to the pentagon
+put the red block close to the star
+put the red block close to the yellow block
+put the red block close to the yellow pentagon
+put the red block next to the blue block
+put the red block next to the blue cube
+put the red block next to the cube
+put the red block next to the green block
+put the red block next to the green star
+put the red block next to the pentagon
+put the red block next to the star
+put the red block next to the yellow block
+put the red block next to the yellow pentagon
+put the red block to the blue block
+put the red block to the blue cube
+put the red block to the cube
+put the red block to the green block
+put the red block to the green star
+put the red block to the pentagon
+put the red block to the star
+put the red block to the yellow block
+put the red block to the yellow pentagon
+put the red block towards the blue block
+put the red block towards the blue cube
+put the red block towards the cube
+put the red block towards the green block
+put the red block towards the green star
+put the red block towards the pentagon
+put the red block towards the star
+put the red block towards the yellow block
+put the red block towards the yellow pentagon
+put the red moon close to the blue block
+put the red moon close to the blue cube
+put the red moon close to the cube
+put the red moon close to the green block
+put the red moon close to the green star
+put the red moon close to the pentagon
+put the red moon close to the star
+put the red moon close to the yellow block
+put the red moon close to the yellow pentagon
+put the red moon next to the blue block
+put the red moon next to the blue cube
+put the red moon next to the cube
+put the red moon next to the green block
+put the red moon next to the green star
+put the red moon next to the pentagon
+put the red moon next to the star
+put the red moon next to the yellow block
+put the red moon next to the yellow pentagon
+put the red moon to the blue block
+put the red moon to the blue cube
+put the red moon to the cube
+put the red moon to the green block
+put the red moon to the green star
+put the red moon to the pentagon
+put the red moon to the star
+put the red moon to the yellow block
+put the red moon to the yellow pentagon
+put the red moon towards the blue block
+put the red moon towards the blue cube
+put the red moon towards the cube
+put the red moon towards the green block
+put the red moon towards the green star
+put the red moon towards the pentagon
+put the red moon towards the star
+put the red moon towards the yellow block
+put the red moon towards the yellow pentagon
+put the star close to the blue block
+put the star close to the blue cube
+put the star close to the cube
+put the star close to the moon
+put the star close to the pentagon
+put the star close to the red block
+put the star close to the red moon
+put the star close to the yellow block
+put the star close to the yellow pentagon
+put the star next to the blue block
+put the star next to the blue cube
+put the star next to the cube
+put the star next to the moon
+put the star next to the pentagon
+put the star next to the red block
+put the star next to the red moon
+put the star next to the yellow block
+put the star next to the yellow pentagon
+put the star to the blue block
+put the star to the blue cube
+put the star to the cube
+put the star to the moon
+put the star to the pentagon
+put the star to the red block
+put the star to the red moon
+put the star to the yellow block
+put the star to the yellow pentagon
+put the star towards the blue block
+put the star towards the blue cube
+put the star towards the cube
+put the star towards the moon
+put the star towards the pentagon
+put the star towards the red block
+put the star towards the red moon
+put the star towards the yellow block
+put the star towards the yellow pentagon
+put the yellow block close to the blue block
+put the yellow block close to the blue cube
+put the yellow block close to the cube
+put the yellow block close to the green block
+put the yellow block close to the green star
+put the yellow block close to the moon
+put the yellow block close to the red block
+put the yellow block close to the red moon
+put the yellow block close to the star
+put the yellow block next to the blue block
+put the yellow block next to the blue cube
+put the yellow block next to the cube
+put the yellow block next to the green block
+put the yellow block next to the green star
+put the yellow block next to the moon
+put the yellow block next to the red block
+put the yellow block next to the red moon
+put the yellow block next to the star
+put the yellow block to the blue block
+put the yellow block to the blue cube
+put the yellow block to the cube
+put the yellow block to the green block
+put the yellow block to the green star
+put the yellow block to the moon
+put the yellow block to the red block
+put the yellow block to the red moon
+put the yellow block to the star
+put the yellow block towards the blue block
+put the yellow block towards the blue cube
+put the yellow block towards the cube
+put the yellow block towards the green block
+put the yellow block towards the green star
+put the yellow block towards the moon
+put the yellow block towards the red block
+put the yellow block towards the red moon
+put the yellow block towards the star
+put the yellow pentagon close to the blue block
+put the yellow pentagon close to the blue cube
+put the yellow pentagon close to the cube
+put the yellow pentagon close to the green block
+put the yellow pentagon close to the green star
+put the yellow pentagon close to the moon
+put the yellow pentagon close to the red block
+put the yellow pentagon close to the red moon
+put the yellow pentagon close to the star
+put the yellow pentagon next to the blue block
+put the yellow pentagon next to the blue cube
+put the yellow pentagon next to the cube
+put the yellow pentagon next to the green block
+put the yellow pentagon next to the green star
+put the yellow pentagon next to the moon
+put the yellow pentagon next to the red block
+put the yellow pentagon next to the red moon
+put the yellow pentagon next to the star
+put the yellow pentagon to the blue block
+put the yellow pentagon to the blue cube
+put the yellow pentagon to the cube
+put the yellow pentagon to the green block
+put the yellow pentagon to the green star
+put the yellow pentagon to the moon
+put the yellow pentagon to the red block
+put the yellow pentagon to the red moon
+put the yellow pentagon to the star
+put the yellow pentagon towards the blue block
+put the yellow pentagon towards the blue cube
+put the yellow pentagon towards the cube
+put the yellow pentagon towards the green block
+put the yellow pentagon towards the green star
+put the yellow pentagon towards the moon
+put the yellow pentagon towards the red block
+put the yellow pentagon towards the red moon
+put the yellow pentagon towards the star
+slide the blue block close to the green block
+slide the blue block close to the green star
+slide the blue block close to the moon
+slide the blue block close to the pentagon
+slide the blue block close to the red block
+slide the blue block close to the red moon
+slide the blue block close to the star
+slide the blue block close to the yellow block
+slide the blue block close to the yellow pentagon
+slide the blue block next to the green block
+slide the blue block next to the green star
+slide the blue block next to the moon
+slide the blue block next to the pentagon
+slide the blue block next to the red block
+slide the blue block next to the red moon
+slide the blue block next to the star
+slide the blue block next to the yellow block
+slide the blue block next to the yellow pentagon
+slide the blue block to the green block
+slide the blue block to the green star
+slide the blue block to the moon
+slide the blue block to the pentagon
+slide the blue block to the red block
+slide the blue block to the red moon
+slide the blue block to the star
+slide the blue block to the yellow block
+slide the blue block to the yellow pentagon
+slide the blue block towards the green block
+slide the blue block towards the green star
+slide the blue block towards the moon
+slide the blue block towards the pentagon
+slide the blue block towards the red block
+slide the blue block towards the red moon
+slide the blue block towards the star
+slide the blue block towards the yellow block
+slide the blue block towards the yellow pentagon
+slide the blue cube close to the green block
+slide the blue cube close to the green star
+slide the blue cube close to the moon
+slide the blue cube close to the pentagon
+slide the blue cube close to the red block
+slide the blue cube close to the red moon
+slide the blue cube close to the star
+slide the blue cube close to the yellow block
+slide the blue cube close to the yellow pentagon
+slide the blue cube next to the green block
+slide the blue cube next to the green star
+slide the blue cube next to the moon
+slide the blue cube next to the pentagon
+slide the blue cube next to the red block
+slide the blue cube next to the red moon
+slide the blue cube next to the star
+slide the blue cube next to the yellow block
+slide the blue cube next to the yellow pentagon
+slide the blue cube to the green block
+slide the blue cube to the green star
+slide the blue cube to the moon
+slide the blue cube to the pentagon
+slide the blue cube to the red block
+slide the blue cube to the red moon
+slide the blue cube to the star
+slide the blue cube to the yellow block
+slide the blue cube to the yellow pentagon
+slide the blue cube towards the green block
+slide the blue cube towards the green star
+slide the blue cube towards the moon
+slide the blue cube towards the pentagon
+slide the blue cube towards the red block
+slide the blue cube towards the red moon
+slide the blue cube towards the star
+slide the blue cube towards the yellow block
+slide the blue cube towards the yellow pentagon
+slide the cube close to the green block
+slide the cube close to the green star
+slide the cube close to the moon
+slide the cube close to the pentagon
+slide the cube close to the red block
+slide the cube close to the red moon
+slide the cube close to the star
+slide the cube close to the yellow block
+slide the cube close to the yellow pentagon
+slide the cube next to the green block
+slide the cube next to the green star
+slide the cube next to the moon
+slide the cube next to the pentagon
+slide the cube next to the red block
+slide the cube next to the red moon
+slide the cube next to the star
+slide the cube next to the yellow block
+slide the cube next to the yellow pentagon
+slide the cube to the green block
+slide the cube to the green star
+slide the cube to the moon
+slide the cube to the pentagon
+slide the cube to the red block
+slide the cube to the red moon
+slide the cube to the star
+slide the cube to the yellow block
+slide the cube to the yellow pentagon
+slide the cube towards the green block
+slide the cube towards the green star
+slide the cube towards the moon
+slide the cube towards the pentagon
+slide the cube towards the red block
+slide the cube towards the red moon
+slide the cube towards the star
+slide the cube towards the yellow block
+slide the cube towards the yellow pentagon
+slide the green block close to the blue block
+slide the green block close to the blue cube
+slide the green block close to the cube
+slide the green block close to the moon
+slide the green block close to the pentagon
+slide the green block close to the red block
+slide the green block close to the red moon
+slide the green block close to the yellow block
+slide the green block close to the yellow pentagon
+slide the green block next to the blue block
+slide the green block next to the blue cube
+slide the green block next to the cube
+slide the green block next to the moon
+slide the green block next to the pentagon
+slide the green block next to the red block
+slide the green block next to the red moon
+slide the green block next to the yellow block
+slide the green block next to the yellow pentagon
+slide the green block to the blue block
+slide the green block to the blue cube
+slide the green block to the cube
+slide the green block to the moon
+slide the green block to the pentagon
+slide the green block to the red block
+slide the green block to the red moon
+slide the green block to the yellow block
+slide the green block to the yellow pentagon
+slide the green block towards the blue block
+slide the green block towards the blue cube
+slide the green block towards the cube
+slide the green block towards the moon
+slide the green block towards the pentagon
+slide the green block towards the red block
+slide the green block towards the red moon
+slide the green block towards the yellow block
+slide the green block towards the yellow pentagon
+slide the green star close to the blue block
+slide the green star close to the blue cube
+slide the green star close to the cube
+slide the green star close to the moon
+slide the green star close to the pentagon
+slide the green star close to the red block
+slide the green star close to the red moon
+slide the green star close to the yellow block
+slide the green star close to the yellow pentagon
+slide the green star next to the blue block
+slide the green star next to the blue cube
+slide the green star next to the cube
+slide the green star next to the moon
+slide the green star next to the pentagon
+slide the green star next to the red block
+slide the green star next to the red moon
+slide the green star next to the yellow block
+slide the green star next to the yellow pentagon
+slide the green star to the blue block
+slide the green star to the blue cube
+slide the green star to the cube
+slide the green star to the moon
+slide the green star to the pentagon
+slide the green star to the red block
+slide the green star to the red moon
+slide the green star to the yellow block
+slide the green star to the yellow pentagon
+slide the green star towards the blue block
+slide the green star towards the blue cube
+slide the green star towards the cube
+slide the green star towards the moon
+slide the green star towards the pentagon
+slide the green star towards the red block
+slide the green star towards the red moon
+slide the green star towards the yellow block
+slide the green star towards the yellow pentagon
+slide the moon close to the blue block
+slide the moon close to the blue cube
+slide the moon close to the cube
+slide the moon close to the green block
+slide the moon close to the green star
+slide the moon close to the pentagon
+slide the moon close to the star
+slide the moon close to the yellow block
+slide the moon close to the yellow pentagon
+slide the moon next to the blue block
+slide the moon next to the blue cube
+slide the moon next to the cube
+slide the moon next to the green block
+slide the moon next to the green star
+slide the moon next to the pentagon
+slide the moon next to the star
+slide the moon next to the yellow block
+slide the moon next to the yellow pentagon
+slide the moon to the blue block
+slide the moon to the blue cube
+slide the moon to the cube
+slide the moon to the green block
+slide the moon to the green star
+slide the moon to the pentagon
+slide the moon to the star
+slide the moon to the yellow block
+slide the moon to the yellow pentagon
+slide the moon towards the blue block
+slide the moon towards the blue cube
+slide the moon towards the cube
+slide the moon towards the green block
+slide the moon towards the green star
+slide the moon towards the pentagon
+slide the moon towards the star
+slide the moon towards the yellow block
+slide the moon towards the yellow pentagon
+slide the pentagon close to the blue block
+slide the pentagon close to the blue cube
+slide the pentagon close to the cube
+slide the pentagon close to the green block
+slide the pentagon close to the green star
+slide the pentagon close to the moon
+slide the pentagon close to the red block
+slide the pentagon close to the red moon
+slide the pentagon close to the star
+slide the pentagon next to the blue block
+slide the pentagon next to the blue cube
+slide the pentagon next to the cube
+slide the pentagon next to the green block
+slide the pentagon next to the green star
+slide the pentagon next to the moon
+slide the pentagon next to the red block
+slide the pentagon next to the red moon
+slide the pentagon next to the star
+slide the pentagon to the blue block
+slide the pentagon to the blue cube
+slide the pentagon to the cube
+slide the pentagon to the green block
+slide the pentagon to the green star
+slide the pentagon to the moon
+slide the pentagon to the red block
+slide the pentagon to the red moon
+slide the pentagon to the star
+slide the pentagon towards the blue block
+slide the pentagon towards the blue cube
+slide the pentagon towards the cube
+slide the pentagon towards the green block
+slide the pentagon towards the green star
+slide the pentagon towards the moon
+slide the pentagon towards the red block
+slide the pentagon towards the red moon
+slide the pentagon towards the star
+slide the red block close to the blue block
+slide the red block close to the blue cube
+slide the red block close to the cube
+slide the red block close to the green block
+slide the red block close to the green star
+slide the red block close to the pentagon
+slide the red block close to the star
+slide the red block close to the yellow block
+slide the red block close to the yellow pentagon
+slide the red block next to the blue block
+slide the red block next to the blue cube
+slide the red block next to the cube
+slide the red block next to the green block
+slide the red block next to the green star
+slide the red block next to the pentagon
+slide the red block next to the star
+slide the red block next to the yellow block
+slide the red block next to the yellow pentagon
+slide the red block to the blue block
+slide the red block to the blue cube
+slide the red block to the cube
+slide the red block to the green block
+slide the red block to the green star
+slide the red block to the pentagon
+slide the red block to the star
+slide the red block to the yellow block
+slide the red block to the yellow pentagon
+slide the red block towards the blue block
+slide the red block towards the blue cube
+slide the red block towards the cube
+slide the red block towards the green block
+slide the red block towards the green star
+slide the red block towards the pentagon
+slide the red block towards the star
+slide the red block towards the yellow block
+slide the red block towards the yellow pentagon
+slide the red moon close to the blue block
+slide the red moon close to the blue cube
+slide the red moon close to the cube
+slide the red moon close to the green block
+slide the red moon close to the green star
+slide the red moon close to the pentagon
+slide the red moon close to the star
+slide the red moon close to the yellow block
+slide the red moon close to the yellow pentagon
+slide the red moon next to the blue block
+slide the red moon next to the blue cube
+slide the red moon next to the cube
+slide the red moon next to the green block
+slide the red moon next to the green star
+slide the red moon next to the pentagon
+slide the red moon next to the star
+slide the red moon next to the yellow block
+slide the red moon next to the yellow pentagon
+slide the red moon to the blue block
+slide the red moon to the blue cube
+slide the red moon to the cube
+slide the red moon to the green block
+slide the red moon to the green star
+slide the red moon to the pentagon
+slide the red moon to the star
+slide the red moon to the yellow block
+slide the red moon to the yellow pentagon
+slide the red moon towards the blue block
+slide the red moon towards the blue cube
+slide the red moon towards the cube
+slide the red moon towards the green block
+slide the red moon towards the green star
+slide the red moon towards the pentagon
+slide the red moon towards the star
+slide the red moon towards the yellow block
+slide the red moon towards the yellow pentagon
+slide the star close to the blue block
+slide the star close to the blue cube
+slide the star close to the cube
+slide the star close to the moon
+slide the star close to the pentagon
+slide the star close to the red block
+slide the star close to the red moon
+slide the star close to the yellow block
+slide the star close to the yellow pentagon
+slide the star next to the blue block
+slide the star next to the blue cube
+slide the star next to the cube
+slide the star next to the moon
+slide the star next to the pentagon
+slide the star next to the red block
+slide the star next to the red moon
+slide the star next to the yellow block
+slide the star next to the yellow pentagon
+slide the star to the blue block
+slide the star to the blue cube
+slide the star to the cube
+slide the star to the moon
+slide the star to the pentagon
+slide the star to the red block
+slide the star to the red moon
+slide the star to the yellow block
+slide the star to the yellow pentagon
+slide the star towards the blue block
+slide the star towards the blue cube
+slide the star towards the cube
+slide the star towards the moon
+slide the star towards the pentagon
+slide the star towards the red block
+slide the star towards the red moon
+slide the star towards the yellow block
+slide the star towards the yellow pentagon
+slide the yellow block close to the blue block
+slide the yellow block close to the blue cube
+slide the yellow block close to the cube
+slide the yellow block close to the green block
+slide the yellow block close to the green star
+slide the yellow block close to the moon
+slide the yellow block close to the red block
+slide the yellow block close to the red moon
+slide the yellow block close to the star
+slide the yellow block next to the blue block
+slide the yellow block next to the blue cube
+slide the yellow block next to the cube
+slide the yellow block next to the green block
+slide the yellow block next to the green star
+slide the yellow block next to the moon
+slide the yellow block next to the red block
+slide the yellow block next to the red moon
+slide the yellow block next to the star
+slide the yellow block to the blue block
+slide the yellow block to the blue cube
+slide the yellow block to the cube
+slide the yellow block to the green block
+slide the yellow block to the green star
+slide the yellow block to the moon
+slide the yellow block to the red block
+slide the yellow block to the red moon
+slide the yellow block to the star
+slide the yellow block towards the blue block
+slide the yellow block towards the blue cube
+slide the yellow block towards the cube
+slide the yellow block towards the green block
+slide the yellow block towards the green star
+slide the yellow block towards the moon
+slide the yellow block towards the red block
+slide the yellow block towards the red moon
+slide the yellow block towards the star
+slide the yellow pentagon close to the blue block
+slide the yellow pentagon close to the blue cube
+slide the yellow pentagon close to the cube
+slide the yellow pentagon close to the green block
+slide the yellow pentagon close to the green star
+slide the yellow pentagon close to the moon
+slide the yellow pentagon close to the red block
+slide the yellow pentagon close to the red moon
+slide the yellow pentagon close to the star
+slide the yellow pentagon next to the blue block
+slide the yellow pentagon next to the blue cube
+slide the yellow pentagon next to the cube
+slide the yellow pentagon next to the green block
+slide the yellow pentagon next to the green star
+slide the yellow pentagon next to the moon
+slide the yellow pentagon next to the red block
+slide the yellow pentagon next to the red moon
+slide the yellow pentagon next to the star
+slide the yellow pentagon to the blue block
+slide the yellow pentagon to the blue cube
+slide the yellow pentagon to the cube
+slide the yellow pentagon to the green block
+slide the yellow pentagon to the green star
+slide the yellow pentagon to the moon
+slide the yellow pentagon to the red block
+slide the yellow pentagon to the red moon
+slide the yellow pentagon to the star
+slide the yellow pentagon towards the blue block
+slide the yellow pentagon towards the blue cube
+slide the yellow pentagon towards the cube
+slide the yellow pentagon towards the green block
+slide the yellow pentagon towards the green star
+slide the yellow pentagon towards the moon
+slide the yellow pentagon towards the red block
+slide the yellow pentagon towards the red moon
+slide the yellow pentagon towards the star
