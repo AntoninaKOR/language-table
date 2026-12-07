@@ -28,7 +28,6 @@ from language_table.environments.utils.pose3d import Pose3d
 import numpy as np
 from scipy.spatial import transform
 import six
-import tensorflow as tf
 
 
 import pybullet
@@ -425,6 +424,7 @@ def write_pybullet_state(filename, pybullet_state, task,
       'task': task,
       'actions': actions if actions is not None else [],
   }
+  import tensorflow as tf  # pylint: disable=g-import-not-at-top
   with tf.io.gfile.GFile(filename, 'wb') as fdata:
     with gzip.GzipFile(fileobj=fdata) as fzip:
       fzip.write(json.dumps(data).encode('utf-8'))
@@ -432,6 +432,7 @@ def write_pybullet_state(filename, pybullet_state, task,
 
 def read_pybullet_state(filename):
   """Deserialize pybullet state from json file."""
+  import tensorflow as tf  # pylint: disable=g-import-not-at-top
   with tf.io.gfile.GFile(filename, 'rb') as fdata:
     with gzip.GzipFile(fileobj=fdata) as fzip:
       data = json.loads(fzip.read().decode('utf-8'))
