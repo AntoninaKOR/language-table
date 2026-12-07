@@ -55,6 +55,9 @@ def main():
   args = parser.parse_args()
   sentences = instructions.block2block_instructions(
       blocks.LanguageTableBlockVariants[args.block_mode])
+  if not sentences:
+    raise ValueError(f'{args.block_mode} has no block2block instructions '
+                     '(it needs at least 2 blocks).')
   stem = os.path.join(args.outdir, f'{args.block_mode.lower().replace("_", "")}_block2block')
   with open(f'{stem}.txt', 'w') as f:
     f.write('\n'.join(sentences) + '\n')
