@@ -69,10 +69,13 @@ def keep_out(start, goal, polygon, radius, friction=0.0, step=KEEP_OUT_STEP):
   for inc in [(goal - start) / count] * count:
     moved = pos + inc
     fixed = push_out(polygon, radius, moved)
-    if fixed is moved:
-      pos = moved
+    # A point on the zone's outline can test as inside by a rounding error and
+    # come back moved by nothing or by rounding noise, which is no normal.
+    gap = np.linalg.norm(fixed - moved)
+    if gap <= 1e-12:
+      pos = fixed
       continue
-    normal = (fixed - moved) / np.linalg.norm(fixed - moved)  # Outward.
+    normal = (fixed - moved) / gap  # Outward.
     inward = max(0.0, -float(inc @ normal))
     side = inc + inward * normal
     length = float(np.linalg.norm(side))

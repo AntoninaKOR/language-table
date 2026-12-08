@@ -46,6 +46,31 @@ class KeepOutTest(absltest.TestCase):
     steep = keep_out.keep_out([-0.05, -0.01], [0.0, 0.06], SQUARE, 0.01, 0.5)
     self.assertGreater(steep[1], 0.03)
 
+  def test_a_point_on_the_outline_up_to_rounding_moves_freely(self):
+    # push_out can move a point that is inside the zone by a rounding error to
+    # a new array with the same values; keep_out used to divide their zero
+    # difference by its zero norm and return NaN.
+    rng = np.random.default_rng(0)
+    cases = 0
+    for _ in range(100):
+      angle = rng.uniform(0, np.pi)
+      rotation = np.array([[np.cos(angle), -np.sin(angle)],
+                           [np.sin(angle), np.cos(angle)]])
+      polygon = keep_out.convex_hull(
+          SQUARE @ rotation.T + rng.uniform(-0.3, 0.3, 2))
+      edge = polygon[1] - polygon[0]
+      outward = np.array([edge[1], -edge[0]]) / np.linalg.norm(edge)
+      point = (polygon[0] + polygon[1]) / 2 + outward * 0.01 * (1 - 1e-16)
+      pushed = keep_out.push_out(polygon, 0.01, point)
+      if pushed is point or not np.array_equal(pushed, point):
+        continue
+      cases += 1
+      for goal in (point, point + 0.1 * edge):  # Stay, or slide along the edge.
+        with np.errstate(invalid='raise', divide='raise'):
+          end = keep_out.keep_out(point, goal, polygon, 0.01)
+        np.testing.assert_allclose(end, goal, atol=1e-9)
+    self.assertGreater(cases, 0)  # The rounding case was exercised.
+
   def test_never_ends_inside(self):
     rng = np.random.default_rng(0)
     for _ in range(300):
