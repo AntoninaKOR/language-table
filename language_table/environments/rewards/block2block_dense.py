@@ -24,3 +24,16 @@ class DenseBlockToBlockReward(block2block.BlockToBlockReward):
     grip_dist = np.linalg.norm(start - state['effector_translation'])
     reward = 0.9 * np.exp(-20 * goal_dist) + 0.1 * np.exp(-10 * grip_dist)
     return float(reward), False
+
+
+class ScaledDenseBlockToBlockReward(DenseBlockToBlockReward):
+  """DenseBlockToBlockReward halved before success; 1.0 on success.
+
+  Near the target the dense reward pays 0.2-0.4 per step for an untouched
+  layout; halved, success pays about five times the best state before it.
+  Halving is exact, so a dense run's stored rewards convert exactly.
+  """
+
+  def reward(self, state):
+    reward, done = super().reward(state)
+    return (reward if done else 0.5 * reward), done

@@ -47,6 +47,29 @@ class DenseBlockToBlockRewardTest(absltest.TestCase):
     self.assertLess(rewards[0], rewards[1])
     self.assertLess(rewards[1], rewards[2])
 
+  def test_scaled_reward_is_half_the_dense_formula_and_one_on_success(self):
+    dense = make()
+    scaled = make(block2block_dense.ScaledDenseBlockToBlockReward)
+    dense.reset()
+    scaled.reset()  # The same seed: the same blocks, target and layout.
+    calc = dense._reward_calculator
+    for offset in (0.3, 0.1, 0.051):
+      place_start_block(dense, offset)
+      place_start_block(scaled, offset)
+      state = dense._compute_state()
+      start, _ = calc._get_pose_for_block(calc._start_block, state)
+      target, _ = calc._get_pose_for_block(calc._target_block, state)
+      expected = (0.9 * np.exp(-20 * np.linalg.norm(start - target))
+                  + 0.1 * np.exp(-10 * np.linalg.norm(
+                      start - state['effector_translation'])))
+      self.assertEqual(calc.reward(state), (float(expected), False))
+      self.assertEqual(
+          scaled._reward_calculator.reward(scaled._compute_state()),
+          (0.5 * float(expected), False))
+    place_start_block(scaled, 0.045)
+    self.assertEqual(
+        scaled._reward_calculator.reward(scaled._compute_state()), (1.0, True))
+
   def test_sparse_reward_is_unchanged(self):
     env = make(block2block.BlockToBlockReward)
     env.reset()
